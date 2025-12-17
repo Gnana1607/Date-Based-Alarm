@@ -1,13 +1,11 @@
-# Date-Based Alarm
+# Date-Based Reminder
 
-A simple web application that allows users to set an alarm for a specific date and time.
+A simple web-based reminder scheduler that allows users to set reminders for a specific date and time.
 
 ## Features
-- Enter alarm name
-- Select date and time
-- Alarm triggers at the specified time
-- Alarm triggers only once
- (More feature are to be added.)
+- Create a reminder with a name, date, and time
+- Reminder triggers at the specified time
+- Reminder triggers only once
 
 ## Tech Stack
 - HTML
@@ -15,4 +13,5 @@ A simple web application that allows users to set an alarm for a specific date a
 - JavaScript
 
 ## Status
-Initial working version. Further improvements planned.
+Initial working version. Additional features planned.
+This project focuses on implementing time-based logic and scheduling behavior using core JavaScript.
