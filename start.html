@@ -2,15 +2,23 @@
 <html>
     <head>
         <title>Page1</title>
+        <link rel="stylesheet" href="st.css">
     </head>
     <body>
-        <label for="alarmName">Alarm Name:</label>
-        <input type="text" id="alarmName" placeholder=" Enter Alarm Name">
-        <label for="alarmDate">Date:</label>
-        <input type="date" id="alarmDate">
-        <label for="alarmTime">Time:</label>
-        <input type="time" id="alarmTime">
-        <button class="setAlarm" onclick="setAlarm()">Set Alarm</button>
+        <div class="container">
+            <label for="remName">Reminder Name:</label>
+            <input type="text" id="remName" placeholder=" Enter Reminder Name">
+            <label for="remDate">Date:</label>
+            <input type="date" id="remDate">
+            <label for="remTime">Time:</label>
+            <input type="time" id="remTime">
+            <button class="setReminder" onclick="setReminder()">Set Reminder</button>
+            <h3>Your Reminders</h3>
+                <ul id="reminderList"></ul>
+            <button onclick="clearAllReminders()">Clear All Reminders</button>
+            <button onclick="openPastReminders()">Check Past Reminders</button>
+        </div>
+        <script src="s.js"></script>
     </body>
-    <script src="s.js"></script>
+    
 </html>
